@@ -1,25 +1,23 @@
-const concat = (str1, str2) =>{
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.lowerCase = exports.upperCase = exports.capitalize = exports.concat = void 0;
+const concat = (string, string) => {
     return str1 + str2;
 };
-
-const capitalize = (str) => {
+exports.concat = concat;
+const capitalize = (string) => {
     const newStr = str.split(' ')
-    .map(word => word[0].toUpperCase() + word.substr(1))
-    .join(' ');
+        .map(word => word[0].toUpperCase() + word.substr(1))
+        .join(' ');
     return newStr;
 };
-
-const upperCase = (str) => {
+exports.capitalize = capitalize;
+const upperCase = (string) => {
     return str.toUpperCase();
 };
-
-const lowerCase = (str) => {
+exports.upperCase = upperCase;
+const lowerCase = (string) => {
     return str.toLowerCase();
 };
-
-module.exports = {
-    concat,
-    capitalize,
-    upperCase,
-    lowerCase
-};
+exports.lowerCase = lowerCase;
+//# sourceMappingURL=strings.js.map
